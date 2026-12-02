@@ -74,7 +74,7 @@ pull_request_rules:
   - name: Alert on tests failure for automerge
     conditions:
       - label=automerge
-      - status-failure=commit
+      - check-failure=commit
     actions:
       comment:
         message: "🆘 @{{author}}: unable to merge due to CI failure."
